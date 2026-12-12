@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="light">
-  <title>Garagio — Privacy Policy</title>
+  <title>Unaa — Privacy Policy</title>
   <style>
     *{box-sizing:border-box}
     body{margin:0;background:#f7faf8;color:#20332c;font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
@@ -21,34 +21,42 @@
 </head>
 <body>
 <main>
-  <div class="brand">GARAGIO</div>
+  <div class="brand">Unaa</div>
   <h1>Privacy Policy</h1>
-  <p class="meta">Last updated: November 15, 2026</p>
+  <p class="meta">Last updated: December 12, 2026</p>
 
   <section>
     <h2>Overview</h2>
-    <p>Garagio helps you track vehicle mileage, expenses, and maintenance. No account or login is required.</p>
+    <p>Unaa helps you track vehicle mileage, expenses, and maintenance. No account or login is required.</p>
   </section>
 
   <section>
     <h2>Data stored on your device</h2>
-    <p>Vehicle details, mileage, expenses, maintenance records, reminders, selected language and measurement settings, onboarding and announcement state, and cached fuel estimates are stored in private app storage on your device. Garagio does not provide cloud synchronization or store your complete records on our own servers.</p>
-    <p>Android backup is disabled for Garagio. You can export a plaintext JSON copy of the app database through <strong>Profile → My data → Export data</strong>. The export does not include analytics data. After export, the file is outside Garagio and is not protected by the app; you are responsible for storing it securely and choosing where it is saved or shared.</p>
+    <p>Vehicle details, mileage, expenses, maintenance records, reminders, selected language and measurement settings, onboarding and announcement state, and cached fuel estimates are stored in private app storage on your device. Unaa does not provide cloud synchronization or store your complete records on our own servers.</p>
+    <p>Android cloud backup and device-to-device transfer are disabled for Unaa. You can export a plaintext JSON copy of the app database through <strong>Profile → My data → Export data</strong>. The export does not include analytics data. After export, the file is outside Unaa and is not protected by the app; you are responsible for storing it securely and choosing where it is saved or shared.</p>
   </section>
 
   <section>
     <h2>Analytics and diagnostics</h2>
-    <p>We use <a href="https://posthog.com/privacy" rel="noopener noreferrer">PostHog</a> Cloud in the European Union to understand how Garagio is used, fix problems, and improve the app. We send screen-open events, interaction events, event outcomes, and non-content form metadata. Form metadata may include whether a field was filled, a field name from a validation error, and selected options such as a reminder type, unit, or source. We do not send the text or numeric values you enter in forms, including vehicle names, garage names, notes, mileage, dates, fuel prices, currency values, titles, or expense amounts.</p>
-    <p>Garagio also sends a randomly generated app installation identifier, a session identifier, the event format version, and whether the app is a development or production build. PostHog creates a pseudonymous profile linked to the installation identifier. This identifier does not directly contain your name or email address, and Garagio has no account or login.</p>
+    <p>Analytics and diagnostics are optional and off until you choose <strong>Allow</strong> when you first add a vehicle. We use <a href="https://posthog.com/privacy" rel="noopener noreferrer">PostHog</a> Cloud in the European Union to understand how Unaa is used, fix problems, and improve the app. We send screen-open events, interaction events, event outcomes, and non-content form metadata. Form metadata may include whether a field was filled, a field name from a validation error, and selected options such as a reminder type, unit, or source. We do not send the text or numeric values you enter in forms, including vehicle names, garage names, notes, mileage, dates, fuel prices, currency values, titles, or expense amounts.</p>
+    <p>With analytics allowed, Unaa uses Google Play’s install referrer to measure how people find the app. PostHog receives the acquisition channel and, when available, the source, medium, and campaign tags from the installation link.</p>
+    <p>With analytics allowed, Unaa records when it posts a notification and when you tap one. These events include a random notification occurrence identifier, notification type, campaign and template identifiers, delivery source, and the requested app screen. They do not include notification text, vehicle identifiers, or maintenance record contents. Posting does not establish that you saw the notification. Your current analytics choice is checked separately for posting and tapping.</p>
+    <p>Unaa also sends a randomly generated app installation identifier, a session identifier, the event format version, and whether the app is a development or production build. PostHog creates a pseudonymous profile linked to the installation identifier. This identifier does not directly contain your name or email address, and Unaa has no account or login.</p>
     <p>PostHog automatically receives technical information including app version, package name, and build; device manufacturer, model, name, and type; screen size and density; operating system and version; locale and timezone; network type and carrier; user-agent information; and whether the app is running in an emulator or was sideloaded. These attributes are also attached to the pseudonymous profile.</p>
-    <p>PostHog derives approximate location from the request IP address. This can include country, region, city, approximate latitude and longitude, accuracy radius, and timezone. Garagio does not request GPS or precise location permission. We do not use analytics data for third-party advertising, and we do not sell user data.</p>
-    <p>Garagio automatically sends diagnostics for uncaught Java/Kotlin errors and native crashes, and for some unexpected handled failures. These diagnostics can include an exception type, message, stack trace, issue metadata, and the app and device information described above. Garagio filters custom diagnostic properties and does not intentionally add form values, notes, filenames selected for import or export, or other user-entered content.</p>
-    <p>Automatic application-lifecycle capture, automatic screen-view capture, deep-link capture, push-notification capture, session replay, element-interaction capture, rage-click capture, and dead-click capture are disabled. Screen-open events are recorded by Garagio directly. Session replay is not recorded.</p>
+    <p>PostHog derives approximate location from the request IP address. This can include country, region, city, postal code where available, approximate latitude and longitude, accuracy radius, and timezone. Unaa does not request GPS or precise location permission. We do not use analytics data for third-party advertising, and we do not sell user data.</p>
+    <p>Unaa reports diagnostics only for specific unexpected failures that it handles in code. PostHog's automatic capture of uncaught Java/Kotlin errors and native crashes is disabled. Before sending, Unaa replaces the original exception message and cause with a fixed, safe description while retaining the exception class name and stack trace, and it filters custom diagnostic properties. A reported diagnostic may also include issue metadata and the app and device information described above. Unaa does not intentionally add form values, notes, filenames selected for import or export, or other user-entered content.</p>
+    <p>Automatic application-lifecycle capture, automatic screen-view capture, deep-link capture, push-notification capture, session replay, element-interaction capture, rage-click capture, and dead-click capture are disabled. Screen-open events are recorded by Unaa directly. Session replay is not recorded.</p>
+  </section>
+
+  <section>
+    <h2>Your analytics choice</h2>
+    <p>Unaa stores your choice (allowed or denied), the disclosure version, and the time of the decision on your device. Declining analytics does not affect vehicle tracking, reminders, or any other core feature. A bundled copy of this policy is available in the app so you can review it offline.</p>
+    <p>You can withdraw your choice at any time in <strong>Profile → My data → Analytics collection</strong>. Unaa then stops optional analytics and diagnostics, clears pending analytics uploads, and does not queue new analytics events. Feature-flag and remote-configuration requests continue so the app can configure itself; these requests may include technical and pseudonymous identifiers described above.</p>
   </section>
 
   <section>
     <h2>Feature flags and announcements</h2>
-    <p>We use PostHog feature flags to configure parts of the app and to show occasional announcements about Garagio updates, features, and requests for feedback. Announcements are not used to promote unrelated third-party products.</p>
+    <p>We use PostHog feature flags to configure parts of the app and to show occasional announcements about Unaa updates, features, and requests for feedback. Feature-flag and remote-configuration requests continue whether analytics collection is allowed or denied. Announcements are not used to promote unrelated third-party products.</p>
   </section>
 
   <section>
@@ -58,13 +66,13 @@
 
   <section>
     <h2>Data retention</h2>
-    <p>PostHog applies a one-year retention period to analytics and diagnostic events. Expired events are removed during periodic cleanup and may remain briefly after the retention window. Pseudonymous profiles and their properties are stored until you request deletion or we otherwise delete them; deleting a profile also removes its associated events. Aggregated or de-identified information may be retained longer. Session replay data is not collected.</p>
+    <p>PostHog retains analytics and diagnostic events for 30 days under our current plan. Expired events are removed during periodic cleanup and may remain briefly after the retention window. Pseudonymous profiles and their properties are stored until you request deletion or we otherwise delete them. When we delete a profile, we also request deletion of its associated events, which may complete asynchronously. Aggregated or de-identified information may be retained longer. Session replay data is not collected.</p>
   </section>
 
   <section>
     <h2>Data deletion</h2>
-    <p>You can remove all locally stored Garagio records by clearing the app data or uninstalling the app. This does not automatically delete analytics events or the pseudonymous PostHog profile already associated with your installation identifier.</p>
-    <p>To request deletion of analytics data, use <strong>Profile → My data → Request data deletion</strong> before clearing the app data, or email <a href="mailto:dadi21cent@gmail.com">dadi21cent@gmail.com</a>. The in-app action opens a message prefilled with your installation identifier so we can locate the relevant events and profile. We will delete that data unless we are required to retain it by law. If you clear app data before sending the request, include the identifier in another way if you still have it.</p>
+    <p>You can remove all locally stored Unaa records by clearing the app data or uninstalling the app. This does not automatically delete analytics events or the pseudonymous PostHog profile already associated with your installation identifier.</p>
+    <p>To request deletion of analytics data, use <strong>Profile → My data → Request data deletion</strong> before clearing the app data, or email <a href="mailto:dadi21cent@gmail.com">dadi21cent@gmail.com</a>. The in-app action opens a message prefilled with your installation identifier so we can locate the relevant PostHog profile and events. We will delete the profile and its associated events unless we are required to retain them by law. If you clear app data before sending the request, include the identifier in another way if you still have it.</p>
   </section>
 
   <section>
